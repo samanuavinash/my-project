@@ -1,0 +1,5 @@
+{
+  "name": "Neon Snake & Beats",
+  "description": "A neon-themed Snake game combined with an AI music player.",
+  "requestFramePermissions": []
+}
